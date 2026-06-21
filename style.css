@@ -33,8 +33,8 @@ main {
 /* Стили для главной страницы */
 .products {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
 }
 
 .product-card {
@@ -218,7 +218,7 @@ main {
 
 
 /* Адаптивность */
-@media (min-width: 768px) {
+@media (max-width: 768px) {
     .products {
         grid-template-columns: repeat(2, 1fr);
     }
